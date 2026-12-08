@@ -1,3 +1,3 @@
-# flutter_pratice
+# flutter_practice
 
 A new Flutter project.

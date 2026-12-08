@@ -1,4 +1,4 @@
-package com.example.flutter_pratice
+package io.github.nevatrix.flutter_practice
 
 import io.flutter.embedding.android.FlutterActivity
 

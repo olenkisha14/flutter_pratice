@@ -1,14 +1,20 @@
-name: flutter_pratice
-description: "A new Flutter project."
+name: flutter_practice
+description: "Aplicación Flutter con arquitectura limpia por features."
 publish_to: 'none'
 version: 0.1.0+1
 
 environment:
-  sdk: ^3.13.7
+  sdk: ^3.13.5
 
 dependencies:
   flutter:
     sdk: flutter
+  http: ^1.6.0            # API REST
+  sqflite: ^2.4.3         # BD local
+  path: ^1.9.1            # join() para la ruta de la BD
+  get_it: ^9.2.1          # Inyeccion de dependencias
+  flutter_bloc: ^9.1.1    # Cubit
+  shared_preferences: ^2.5.6  # Sesión persistente (token + usuario)
 
 dev_dependencies:
   flutter_test:
@@ -17,3 +23,7 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+
+  # ⚠️ CAMBIA: recursos locales (imágenes). Agrega aquí cualquier carpeta nueva de assets.
+  assets:
+    - assets/images/
